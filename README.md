@@ -47,7 +47,11 @@ The map and scatterplot provide complementary geographic and quantitative views 
 
 ## Data and Reproducibility
 
-This repository is a portfolio presentation of the GIS workflow and final figure. The original research data and editable ArcGIS project are not included in this initial public release. ArcGIS Pro is required to recreate the desktop GIS workflow; the public climate data are available through WorldClim.
+The complete ArcGIS Pro project is available as a downloadable [Project Package (.ppkx)](./Formica_Hybrid_Zone.ppkx), allowing users to open the project and explore its maps, layers, symbology, charts, and layout.
+
+The final figure is also available in [PNG](./formica_hybrid_zone.png) and [PDF](./formica_hybrid_zone.pdf) formats.
+
+ArcGIS Pro is required to open and modify the project. The climate datasets are publicly available through WorldClim.
 
 ## References
 
