@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-This project revisits population genetic and environmental data from my master's research in entomology at the University of California, Riverside. I developed a new GIS visualization in ArcGIS Pro to explore the relationship between genetic ancestry and temperature seasonality in two hybridizing ant species, *Formica pacifica* and *Formica transmontanis*, in Washington and British Columbia.
+My master's research in entomology at the University of California, Riverside, explored the relationship between genetic ancestry and temperature seasonality in two hybridizing ant species, *Formica pacifica* and *Formica transmontanis*, in Washington and British Columbia. This GIS project uses ArcGIS Pro to visualize the spatial patterns of genetic ancestry and climatic variation investigated in that research.
 
 The goal was to integrate geographic, climatic, and genetic information into a single figure that communicates both spatial patterns and quantitative relationships.
 
@@ -32,7 +32,9 @@ The goal was to integrate geographic, climatic, and genetic information into a s
 
 Temperature seasonality and genetic ancestry exhibited a strong, statistically significant relationship (p < 0.001). Samples from areas with greater temperature seasonality generally exhibited lower *F. pacifica* ancestry and higher *F. transmontanis* ancestry.
 
-The map and scatterplot provide complementary geographic and quantitative views of this pattern, illustrating how genetic ancestry tracks the climatic gradient across the Cascade Range. The relationship suggests that climate may contribute to structuring the hybrid zone.
+The two parental species occupy environments at opposite ends of the temperature seasonality gradient, while hybrids are predominantly found in intermediate climatic conditions, suggesting that hybrids may have climatic adaptations intermediate to those of their parental species.
+
+The map and scatterplot provide complementary geographic and quantitative views of this pattern, illustrating how genetic ancestry tracks the climatic gradient across the Cascade Range.
 
 ## Technical Skills Demonstrated
 
