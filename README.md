@@ -1,6 +1,6 @@
 # Mapping Climate and Genetic Ancestry in a Formica Hybrid Zone
 
-**Tom Nonacs | GIS Portfolio Project | ArcGIS Pro · R · Spatial Data Visualization**
+**Tom Nonacs | ArcGIS Pro · R · Spatial Data Visualization**
 
 ![Map of Formica genetic ancestry and temperature seasonality in the Pacific Northwest](./formica_hybrid_zone.png)
 
